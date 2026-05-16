@@ -1,0 +1,160 @@
+/* Reset Default Styles */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Header */
+
+header{
+    background-color: #1e293b;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+}
+
+/* Navigation */
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+
+nav a:hover{
+    color: #38bdf8;
+}
+
+/* Hero Section */
+
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+
+    background: linear-gradient(to right, #2563eb, #38bdf8);
+
+    color: white;
+}
+
+/* Buttons */
+
+button{
+    margin-top: 20px;
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: #1e293b;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Button Hover */
+
+button:hover{
+    background-color: #0f172a;
+    transform: scale(1.05);
+}
+
+/* Cards */
+
+.card{
+    background-color: white;
+
+    width: 80%;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Skills */
+
+.skills-container{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    margin-top: 20px;
+}
+
+.skill{
+    background-color: #2563eb;
+    color: white;
+
+    padding: 10px 20px;
+
+    border-radius: 20px;
+}
+
+/* Projects */
+
+.project-box{
+    background-color: #e2e8f0;
+
+    padding: 20px;
+
+    margin-top: 15px;
+
+    border-radius: 10px;
+}
+
+/* Footer */
+
+footer{
+    background-color: #1e293b;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav{
+        margin-top: 15px;
+    }
+
+    .card{
+        width: 95%;
+    }
+
+    .skills-container{
+        justify-content: center;
+    }
+}
